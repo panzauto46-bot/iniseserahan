@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+.vercel/
+.sixth/
+gallery-page.png
+instagram-*.html
+instagram-*.txt
+.aistudio/
+assets/.aistudio/
+*.log
+.env*
+!.env.example
